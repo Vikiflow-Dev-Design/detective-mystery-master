@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detective Mystery Masters</title>
+    <link rel="stylesheet" href="../dist/global.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .scrolling-banner {
+        animation: scroll 20s linear infinite;
+      }
+      .scrolling-banner div {
+        margin-right: 20rem;
+      }
+
+      .container {
+        max-width: 140rem;
+        margin: 0 auto;
+      }
+
+      @keyframes scroll {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .hero-bg {
+        background: linear-gradient(135deg, #e8d5b7 0%, #d4c4a8 100%);
+      }
+      .nav-shadow {
+        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+      }
+      .hero-image {
+        filter: drop-shadow(0 25px 25px rgba(0, 0, 0, 0.15));
+      }
+    </style>
+  </head>
+  <body class="bg-yellow">
+    <!-- Top Banner -->
+    <div
+      class="bg-red text-white py-2 text-xs font-medium overflow-hidden h-[5rem] flex justify-center"
+    >
+      <div
+        class="scrolling-banner flex items-center whitespace-nowrap text-size2"
+      >
+        <div class="flex items-center space-x-2">
+          <span>🚚 FREE SHIPPING OVER 100 USD</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <span>💰 SAVE 75 USD WITH BUNDLES</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <span>🚚 FREE SHIPPING OVER 100 USD</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <span>💰 SAVE 75 USD WITH BUNDLES</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <span>🚚 FREE SHIPPING OVER 100 USD</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <span>💰 SAVE 75 USD WITH BUNDLES</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <span>🚚 FREE SHIPPING OVER 100 USD</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <span>💰 SAVE 75 USD WITH BUNDLES</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav
+      class="container text-[1.6rem] font-bold py-4 px-8 flex items-center justify-between"
+    >
+      <div class="flex items-center justify-between">
+        <div class="flex items-center text-[1rem] mr-[5rem]">
+          <div class="text-black font-bold leading-tight tracking-tight">
+            DETECTIVE<br />
+            MYSTERY<br />
+            MASTERS
+          </div>
+        </div>
+
+        <div class="flex items-center space-x-8 ml-[5rem]">
+          <div class="flex items-center space-x-1 cursor-pointer">
+            <span class="text-black font-medium">Products</span>
+            <svg
+              class="w-4 h-4 text-black"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              ></path>
+            </svg>
+          </div>
+          <div class="flex items-center space-x-2 cursor-pointer">
+            <span class="text-black font-medium">Sale</span>
+            <span
+              class="bg-orange text-white px-2 py-1 rounded text-xs font-bold"
+              >50%</span
+            >
+          </div>
+          <span class="text-black font-medium cursor-pointer">Bundles</span>
+        </div>
+      </div>
+
+      <div class="flex items-center space-x-4">
+        <button
+          class="bg-yellow text-black px-6 py-2 rounded-full font-bold hover:bg-opacity-90 transition-all"
+        >
+          SHOP ALL
+        </button>
+        <div class="relative cursor-pointer">
+          <svg
+            class="w-6 h-6 text-black"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"
+            ></path>
+          </svg>
+          <span
+            class="absolute -top-2 -right-2 bg-orange text-white rounded-full w-5 h-5 flex items-center justify-center text-xs font-bold"
+            >2</span
+          >
+        </div>
+        <div
+          class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center text-white font-bold text-sm"
+        >
+          V
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="">
+      <div
+        class="container mx-auto px-8 py-16 flex items-center justify-center gap-x-[4rem] h-full"
+      >
+        <!-- Left Content -->
+        <div
+          class="flex flex-col justify-center text-center w-1/2 bg-yellow-light h-screen rounded-3xl"
+        >
+          <div class="mb-[10rem]">
+            <!-- Customer Reviews -->
+            <div class="flex items-center justify-center space-x-4 mb-8">
+              <div class="flex -space-x-2">
+                <img
+                  src="utils/027d49554539c0dd5d0ebbde2f0bc264367999f7.jpg"
+                  alt="customer"
+                  class="w-12 h-12 rounded-full border-2 border-white object-cover"
+                />
+                <img
+                  src="utils/0df5d80b43bb29ea9825bfa0ea87f829de009832.jpg"
+                  alt="customer"
+                  class="w-12 h-12 rounded-full border-2 border-white object-cover"
+                />
+                <img
+                  src="utils/5fc4bfbec53f959ed35e8e24e006a8e34c5dd853.jpg"
+                  alt="customer"
+                  class="w-12 h-12 rounded-full border-2 border-white object-cover"
+                />
+                <img
+                  src="utils/65591549e8c064053c53f237eb79d0c9d7d52d08.jpg"
+                  alt="customer"
+                  class="w-12 h-12 rounded-full border-2 border-white object-cover"
+                />
+                <img
+                  src="utils/6cd004d961b7d431d706fd45f8221535b323b312.jpg"
+                  alt="customer"
+                  class="w-12 h-12 rounded-full border-2 border-white object-cover"
+                />
+              </div>
+              <div>
+                <div class="flex items-center space-x-1 mb-1">
+                  <span class="text-orange text-lg">★★★★★</span>
+                  <span class="text-black font-semibold ml-2">4.8 / 5.0</span>
+                </div>
+                <p class="text-black text-sm">from 145,000+ players</p>
+              </div>
+            </div>
+
+            <!-- Main Heading -->
+            <h1
+              class="text-black font-black text-7xl leading-none mb-8 tracking-normal"
+            >
+              THINK YOU CAN<br />
+              CRACK THE CASE?
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-black text-xl mb-12 font-medium">
+              Gather Friends, Solve Crimes, Become the Hero
+            </p>
+
+            <!-- CTA Button -->
+            <button
+              class="w-max bg-orange text-white px-8 py-4 rounded-full font-bold text-lg flex items-center mx-auto hover:bg-opacity-90 transition-all mb-20"
+            >
+              <span>SHOP CASES WITH 70% OFF</span>
+              <svg
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                ></path>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Features -->
+          <div class="grid grid-cols-4 gap-8 pt-8">
+            <div class="text-center">
+              <div
+                class="w-16 h-16 mx-auto mb-3 flex items-center justify-center"
+              >
+                <svg
+                  class="w-12 h-12 text-black"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                  ></path>
+                </svg>
+              </div>
+              <p class="text-black font-bold text-xs tracking-wide">
+                REALISTIC MATERIALS
+              </p>
+            </div>
+            <div class="text-center">
+              <div
+                class="w-16 h-16 mx-auto mb-3 flex items-center justify-center"
+              >
+                <svg
+                  class="w-12 h-12 text-black"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"
+                  ></path>
+                </svg>
+              </div>
+              <p class="text-black font-bold text-xs tracking-wide">
+                FREE SHIPPING
+              </p>
+            </div>
+            <div class="text-center">
+              <div
+                class="w-16 h-16 mx-auto mb-3 flex items-center justify-center"
+              >
+                <svg
+                  class="w-12 h-12 text-black"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                  ></path>
+                </svg>
+              </div>
+              <p class="text-black font-bold text-xs tracking-wide">
+                PERFECT FOR 1-8 PEOPLE
+              </p>
+            </div>
+            <div class="text-center">
+              <div
+                class="w-16 h-16 mx-auto mb-3 flex items-center justify-center"
+              >
+                <svg
+                  class="w-12 h-12 text-black"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"
+                  ></path>
+                </svg>
+              </div>
+              <p class="text-black font-bold text-xs tracking-wide">
+                GIFT-READY
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Content - Hero Image -->
+        <div class="w-1/2 relative">
+          <div class="relative">
+            <!-- Main detective scene image - try different images -->
+            <img
+              src="utils/people.png"
+              alt="Detective scene"
+              class="w-full h-auto rounded-3xl hero-image"
+              onerror="this.src='utils/2a605c1e57bcd535c20fb118b3b85989ce7e0b43.png'"
+            />
+
+            <!-- "How it works" overlay -->
+            <div class="absolute bottom-6 left-6 rounded-2xl shadow-xl">
+              <img
+                src="utils/paper.png"
+                alt="How it works"
+                class="w-full rounded-xl object-cover"
+                onerror="this.src='utils/7cf28b92aa5a572426fef20945dbf5e5f61a280b.png'"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

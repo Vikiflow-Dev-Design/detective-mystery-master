@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Satoshi", "sans-serif";
+
+  --text-size1: 1rem;
+  --text-size2: 2rem;
+  --text-size3: 3rem;
+  --text-size4: 4rem;
+  --text-size5: 5rem;
+  --text-size6: 6rem;
+  --text-size7: 7rem;
+  --text-size8: 8rem;
+  --text-size9: 9rem;
+  --text-size10: 10rem;
+  --text-size12: 12rem;
+  --text-size11: 11rem;
+  --text-size13: 13rem;
+  --text-size14: 14rem;
+  --text-size15: 15rem;
+
+  --color-*: initial;
+  --color-black: #0c0c0e;
+  --color-orange: #d35400;
+  --color-green: #1e3a34;
+  --color-yellow: #f1d8c0;
+  --color-yellow-light: #ffe6cd;
+  --color-white: #d6d5d2;
+  --color-red: #5c2a2a;
+
+
+  --ease-fluid: cubic-bezier(0.3, 0, 0, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+  /* ... */
+}
+
+* {
+  /* padding: 0; */
+  /* margin: 0; */
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
